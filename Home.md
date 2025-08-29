@@ -3,4 +3,4 @@
 Hola Mundo!!!
 
 
-Para mayor información ([Contactos](https://github.com/paolasoto-collab/avenger/wiki/Contactos))
+Para mayor información [contactarme aquí](https://github.com/paolasoto-collab/avenger/wiki/Contactos)
