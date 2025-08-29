@@ -1,5 +1,3 @@
-## Aca mi lista de contactos importantes:
-* Juan
-* Jose
-* Luis
-* Carlos
+## Contáctame:
+* Mi correo paosoto@
+* Mi tlf 11-*********
